@@ -6,5 +6,4 @@
 
 ##2.  [DiningTuCao Android手机客户端工程代码](https://github.com/RoyalStyle/DiningTuCao_Client) 
 
-##3. 什么，我们根本没有录入完全西电的窗口，窗口下的菜系？  
-[**由我来补全**](https://github.com/RoyalStyle/DiningTuCao_Server/wiki/%E5%BD%95%E5%85%A5%E7%AA%97%E5%8F%A3%E5%92%8C%E8%8F%9C%E8%B0%B1)。
+##3. [什么，我们根本没有录入完全西电的窗口，窗口下的菜系？由我来补全](https://github.com/RoyalStyle/DiningTuCao_Server/wiki/%E5%BD%95%E5%85%A5%E7%AA%97%E5%8F%A3%E5%92%8C%E8%8F%9C%E8%B0%B1)
